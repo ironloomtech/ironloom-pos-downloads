@@ -8,10 +8,13 @@ These are the same files as on [pos.ironloomtechnologies.com](https://pos.ironlo
 
 | File | Version | Size |
 |---|---|---|
-| `IronloomPOS-Setup-1.0.49.exe` | 1.0.49 | 16.8 MB |
+| `IronloomPOS-Setup-1.0.104.exe` (Standard) | 1.0.104 | 25.6 MB |
+| `IronloomPOSPro-Setup-1.0.104.exe` (Pro) | 1.0.104 | 26.1 MB |
 | `IronloomPOSLite-Setup-1.0.92.exe` (Lite, free) | 1.0.92 | 17.2 MB |
 
 - Free trial for 14 days, on a master PC and one till in the same store. The trial is the full program.
+- **Pro** has everything in Standard plus restaurant and café tools such as tables, kitchen screens and QR ordering.
+- New in 1.0.104: a calculator on every screen, gift receipts without prices, a training mode for new cashiers, and Find my old POS data. [What's new](https://pos.ironloomtechnologies.com/updates/)
 - Needs a PC with Windows 7 SP1, 8.1, 10 or 11 and 2 GB of memory.
 - Needs internet at the first start, to begin the trial.
 - No devices needed to try it: built-in simulators stand in for the scanner, printer and drawer.
@@ -45,10 +48,10 @@ To install an app, download the `.apk` on the phone, open it, and allow your bro
 Every file is listed with its SHA-256 checksum in [`SHA256SUMS.txt`](SHA256SUMS.txt). On Windows:
 
 ```
-certutil -hashfile IronloomPOS-Setup-1.0.49.exe SHA256
+certutil -hashfile IronloomPOS-Setup-1.0.104.exe SHA256
 ```
 
-The result must match the line for that file. The Android apps are signed by Ironloom Technologies LLC.
+The result must match the line for that file. The Windows installers and the Android apps are signed by Ironloom Technologies LLC.
 
 ## Help
 
